@@ -1,6 +1,6 @@
 {
- "codigo": 4,
- "nome": "4.0",
- "sha256": "78782001e27f21844b3a14675ae09c0c39a9feacfdfde649700c41cfcbb38474",
- "novidades": "Painel com gráficos e alertas, quadro de tarefas, visão do mês, relatórios em PDF e planilha, replanejar com um toque, sugestão de rotina e conversa com o Claude."
+ "codigo": 5,
+ "nome": "5.0",
+ "sha256": "39faff2e0cfdc1c0cf328b35371256afa38f3ebcee5b364a5b89065c1ba3304f",
+ "novidades": "Piloto automático: o Giro organiza sua agenda sozinho, ao abrir e com o app fechado. Com o Claude conectado, é ele quem decide o que priorizar. Dá para desfazer."
 }
