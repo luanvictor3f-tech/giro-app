@@ -1,6 +1,6 @@
 {
- "codigo": 3,
- "nome": "3.0",
- "sha256": "07b79f5daf2f4b458dfb4ee060d01955c77dc703823ae449039e574f74e40b07",
- "novidades": "Botão para atualizar o app por dentro, sem precisar baixar o arquivo na conversa."
+ "codigo": 4,
+ "nome": "4.0",
+ "sha256": "78782001e27f21844b3a14675ae09c0c39a9feacfdfde649700c41cfcbb38474",
+ "novidades": "Painel com gráficos e alertas, quadro de tarefas, visão do mês, relatórios em PDF e planilha, replanejar com um toque, sugestão de rotina e conversa com o Claude."
 }
