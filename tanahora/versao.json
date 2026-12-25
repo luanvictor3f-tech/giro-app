@@ -1,6 +1,6 @@
 {
- "codigo": 2,
- "nome": "1.1",
- "sha256": "38319a49c8389bee96535fa88b5e2d1baa7dc606524abecad79b263a1ed0cbd6",
- "novidades": "No bingo, os jogadores não veem mais os números sorteados: é preciso ouvir e marcar."
+ "codigo": 3,
+ "nome": "1.2",
+ "sha256": "a5127ccf8bdbd0d4366ae6d541a02d40cd8203b5f0ef25326968994c2a529e24",
+ "novidades": "Conexão do bingo corrigida: funciona em Wi-Fi sem internet, explica o motivo quando não conecta e troca o código sozinho se a rede mudar."
 }
