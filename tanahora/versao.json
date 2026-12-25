@@ -1,6 +1,6 @@
 {
- "codigo": 3,
- "nome": "1.2",
- "sha256": "a5127ccf8bdbd0d4366ae6d541a02d40cd8203b5f0ef25326968994c2a529e24",
- "novidades": "Conexão do bingo corrigida: funciona em Wi-Fi sem internet, explica o motivo quando não conecta e troca o código sozinho se a rede mudar."
+ "codigo": 4,
+ "nome": "1.3",
+ "sha256": "20a08a8aefd82c861119391080dd72a178af96d1f9ce971a901dc13f906699e2",
+ "novidades": "Salão de cartelas: ao entrar no bingo, cada um vê as cartelas e escolhe a sua. Duas pessoas nunca ficam com a mesma."
 }
